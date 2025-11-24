@@ -1,0 +1,14 @@
+"""
+Script para ejecutar el servidor FastAPI
+"""
+import uvicorn
+
+if __name__ == "__main__":
+    uvicorn.run(
+        "backend.main:app",
+        host="0.0.0.0",
+        port=8000,
+        reload=True,  # Recarga automática en desarrollo
+        log_level="info"
+    )
+

@@ -1,0 +1,56 @@
+origen,destino,distancia_km,tiempo_min,costo_soles
+Tumbes,Piura,392,340,1489.6
+Piura,Lambayeque,135,120,513
+Lambayeque,La Libertad,208,190,790.4
+La Libertad,Áncash,317,300,1204.6
+Áncash,Lima,400,370,1520
+Lima,Ica,303,260,1151.4
+Ica,Arequipa,721,600,2739.8
+Arequipa,Moquegua,176,150,668.8
+Moquegua,Tacna,128,110,486.4
+
+Callao,Lima,14,25,53.2
+
+Cajamarca,La Libertad,309,330,1174.2
+Cajamarca,Amazonas,260,300,988
+Amazonas,San Martín,272,310,1033.6
+San Martín,Huánuco,394,430,1497.2
+Huánuco,Pasco,176,190,668.8
+Pasco,Junín,140,150,532
+Junín,Huancavelica,179,210,680.2
+Huancavelica,Ayacucho,148,170,562.4
+Ayacucho,Apurímac,129,150,490.2
+Apurímac,Cusco,208,240,790.4
+Cusco,Puno,386,430,1466.8
+Puno,Moquegua,300,340,1140
+
+Loreto,San Martín,478,470,1816.4
+San Martín,Ucayali,513,520,1949.4
+Ucayali,Madre de Dios,610,650,2318
+Madre de Dios,Cusco,528,580,2006.4
+
+Lima,Junín,298,310,1132.4
+Lima,Huánuco,356,380,1352.8
+Junín,Ucayali,450,480,1710
+Ayacucho,Ica,227,260,862.6
+Arequipa,Cusco,511,520,1941.8
+Piura,Cajamarca,239,260,908.2
+Lambayeque,Cajamarca,267,290,1014.6
+La Libertad,Huánuco,402,430,1527.6
+Cusco,Madre de Dios,528,570,2006.4
+
+Tacna,Moquegua,128,110,486.4
+Moquegua,Arequipa,176,150,668.8
+Arequipa,Ica,721,600,2739.8
+Ica,Lima,303,260,1151.4
+Lima,Áncash,400,370,1520
+Áncash,La Libertad,317,300,1204.6
+La Libertad,Lambayeque,208,190,790.4
+Lambayeque,Piura,135,120,513
+Piura,Tumbes,392,340,1489.6
+
+Junín,Pasco,140,150,532
+Pasco,Huánuco,176,190,668.8
+Huánuco,San Martín,394,430,1497.2
+San Martín,Amazonas,272,310,1033.6
+Amazonas,Cajamarca,260,300,988
